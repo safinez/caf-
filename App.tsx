@@ -44,8 +44,8 @@ function App() {
       <Navigation />
 
       {/* Main Content */}
-      <main className="max-w-2xl mx-auto px-4 py-8 pb-20">
-        <div className="space-y-4">
+      <main className="max-w-3xl mx-auto px-4 py-8 pb-20">
+        <div className="space-y-6">
           {MENU_DATA.map((category) => (
             <MenuSection
               key={category.id}
