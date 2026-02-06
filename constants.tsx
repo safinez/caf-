@@ -70,7 +70,7 @@ export const MENU_DATA: MenuCategory[] = [
       { id: 'b9', name: 'Thé menthe', price: 1.9 },
       { id: 'b10', name: 'Canette', price: 2.0 },
       { id: 'b11', name: 'Citronnade', price: 2.4 },
-      { id: 'b12', name: 'Citronnade aux amandes', price: 2.4 },
+      { id: 'b12', name: 'Citronnade aux amandes', price: 3.5 },
       { id: 'b13', name: 'Jus d’orange', price: 2.4 },
       { id: 'b14', name: 'Eau (0.5L)', price: 0.9 },
       { id: 'b15', name: 'Eau (1L)', price: 1.2 },
